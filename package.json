@@ -8,7 +8,7 @@
     "start-cfg": "cd build && lite-server -c ../lite-server-config.json"
   },
   "dependencies": {
-    "@babel/core": "^7.4.5",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.4.5",
     "@nettest/cookie-widget": "git+https://read-cookie-widget:M7HqCJnj6dc9qek2nwWt@gitlab.martes-specure.com/nettest/cookie-widget.git#master",
     "angular-daterangepicker": "^0.2.3-alpha1",
